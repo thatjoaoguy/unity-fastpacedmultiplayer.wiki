@@ -10,3 +10,5 @@ This framework is suited to add a new layer of networking communication on Unity
 6. Demo Development
 7. Packaging and Documentation
 8. Expansion
+
+[Home](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki) | [Authoritative Server Foundations](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki/Authoritative-Server-Foundations)
