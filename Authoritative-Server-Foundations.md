@@ -16,4 +16,4 @@ I'll give a quick explanation of each one, and then we can expand on their speci
 
 I think that's good for the authoritative server, you probably get it. I guess you're ready to move on to the next page :D
 
-🏠[Home](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki) | ⏮ [Framework Progression](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki/Framework-Progression) | ⏭ [Server Component]
+🏠[Home](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki) | ⏮ [Framework Progression](https://github.com/JoaoBorks/unity-fastpacedmultiplayer/wiki/Framework-Progression) | [⏭](www.google.com) [Server Component]
