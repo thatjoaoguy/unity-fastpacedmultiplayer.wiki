@@ -16,4 +16,4 @@ I'll give a quick explanation of each one, and then we can expand on their speci
 
 I think that's good for the authoritative server, you probably get it. I guess you're ready to move on to the next page :D
 
-[🏠Home](/) | [⏮ Framework Progression](Framework-Progression) | [⏭ Server Component]
+[🏠Home](Home) | [⏮ Framework Progression](Framework-Progression) | [⏭ Server Component]
